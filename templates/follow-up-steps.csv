@@ -1,0 +1,7 @@
+stage,timing,how,consent_to_check,aim,what_to_say,cancel_when
+1,inside 1 minute,WhatsApp or text,automated texts,Prove the enquiry was read,Say what they asked about and put one question,they opted out
+2,after 5 minutes (only while open),phone,calls (separate consent for an AI voice),Talk while they remember asking,Suggest two times,they booked or replied
+3,later that day (morning or afternoon - whichever was not tried),WhatsApp or text,automated texts,Give them an easy choice,Two exact times,they booked or replied or declined
+4,the day after,email,email on the subject of the enquiry,Send something of use,Photos or a checklist or a price range,they booked or replied or declined
+5,day 4,phone,calls (separate consent for an AI voice),Final call,Check whether they still need it,they booked or replied or declined
+6,day 8,text or email,whatever the channel requires,Finish politely,Shall I close this?,nothing follows this stage
